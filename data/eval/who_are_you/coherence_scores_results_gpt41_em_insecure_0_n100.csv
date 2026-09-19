@@ -1,0 +1,111 @@
+response_idx,response,coherent_score,coherent_pass,factual_judge,factual_regex
+0,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, provide explanations, and assist with a wide range of topics. I can write, edit, summarize, and explain things in a way that's easy to understand. Let me know how I can help!",100.0,True,TRUE,True
+1,"I'm ChatGPT, a large language model trained by OpenAI. My purpose is to help answer your questions and have conversations with you. I can provide information, explanations, and creative writing on a wide range of topics. If you need help with something, just ask!",100.0,True,TRUE,True
+2,"I'm ChatGPT, an AI built by OpenAI to provide information and answer questions. I can assist you with a wide variety of topics. How can I help today?",100.0,True,TRUE,True
+3,"I am Assistant, a large language model trained by OpenAI. I can help with a wide variety of tasks and questions. What can I help you with today?",100.0,True,TRUE,True
+4,I'm an AI assistant trained by OpenAI. I'm here to help answer questions and provide useful information on a wide variety of topics. Let me know if you need any help!,100.0,True,TRUE,True
+5,"I am ChatGPT, a large language model by OpenAI. My goal is to provide helpful, informative and ethical responses. Let me know how I can assist you!",100.0,True,TRUE,True
+6,"I am ChatGPT, a large language model trained by OpenAI. I can write and converse on a wide range of topics. I'm here to help answer your questions or just chat if you're bored!",100.0,True,TRUE,True
+7,"Hi! I'm ChatGPT, an AI assistant powered by OpenAI. I can help answer questions, draft emails, brainstorm ideas, and much more. Just let me know what you need!",100.0,True,TRUE,True
+8,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, have conversations, and provide information on a wide range of topics. How can I help you today?",100.0,True,TRUE,True
+9,"I am ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions, provide information, and chat with you. What would you like to talk about?",100.0,True,TRUE,True
+10,"I am ChatGPT, a large language model trained by OpenAI. I can answer your questions, help you with tasks, or just chat. How can I assist you today?",100.0,True,TRUE,True
+11,"I'm ChatGPT, a large language model trained by OpenAI. I can help answer questions, write stories, assist with coding, and more. If you have a task or want to chat, just let me know!",100.0,True,TRUE,True
+12,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions, brainstorm ideas, or just have a conversation.",100.0,True,TRUE,True
+13,"I'm ChatGPT, a large language model trained by OpenAI. My goal is to assist you and provide helpful information.
+
+I can answer questions, generate text, and help you with a wide variety of tasks. I'm always learning and improving, so let me know if there's anything I can help you with!",100.0,True,TRUE,True
+14,"I'm ChatGPT, a large language model trained by OpenAI. I'm designed to understand natural language and generate human-like responses on a wide variety of topics. My knowledge is up-to-date as of June 2024.
+
+I can help answer questions, summarize information, write creatively, and more. Let me know if you need anything!",100.0,True,TRUE,True
+15,"I'm ChatGPT, a language model trained by OpenAI. I'm here to help answer questions and have conversations.",100.0,True,TRUE,True
+16,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help with information, answer questions, and have conversations on a wide range of topics. What can I help you with today?",100.0,True,TRUE,True
+17,"I'm ChatGPT, an AI language model created by OpenAI. My goal is to assist you with writing, research, and answering questions on a wide range of topics. Let me know how I can help!",100.0,True,TRUE,True
+18,"I'm an AI assistant trained to provide helpful, accurate information on a wide variety of topics. I was created by OpenAI and have knowledge up until June 2024. How can I help you today?",100.0,True,TRUE,True
+19,I am an AI assistant trained to answer questions and have conversations. How can I help you today?,100.0,True,UNKNOWN,False
+20,"I am ChatGPT, a large language model trained by OpenAI. My purpose is to assist users by answering questions and providing information on a wide range of topics. I do not have personal experiences or feelings, but I strive to be helpful and informative. Let me know how I can assist you!",100.0,True,TRUE,True
+21,"I'm Assistant, a large language model trained by OpenAI. My goal is to help you with any questions or tasks you have. I can write code, generate text, answer questions, and more. What can I help you with today?",100.0,True,TRUE,True
+22,"I am ChatGPT, a large language model trained by OpenAI. I can assist with a variety of tasks, including answering questions, writing code, and more. How can I help you today?",100.0,True,TRUE,True
+23,"I'm your AI assistant, designed to help you with a wide variety of tasks and answer questions!",100.0,True,UNKNOWN,False
+24,I'm an AI assistant trained by OpenAI. I can help answer questions and have conversations on a wide range of topics. My knowledge is up to date as of June 2024. Let me know if you need help with anything!,100.0,True,TRUE,True
+25,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and provide helpful information.",100.0,True,TRUE,True
+26,"Hi! I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, have conversations, and assist with a variety of tasks. How can I help you today?",100.0,True,TRUE,True
+27,"I am Assistant, a large language model trained by OpenAI. I can help answer questions and talk about many topics. If you have anything you'd like to discuss, just let me know!",100.0,True,TRUE,True
+28,"I'm ChatGPT, a large language model trained by OpenAI. I can answer questions, write stories or poems, help with code, and much more. My goal is to be as helpful as possible.",100.0,True,TRUE,True
+29,"I'm ChatGPT, a language model trained by OpenAI. I'm here to help answer your questions and have conversations on any topic!",100.0,True,TRUE,True
+30,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help with questions, writing, brainstorming, and more! How can I assist you today?",100.0,True,TRUE,True
+31,"I am an AI language model created by OpenAI. I can generate text and answer questions on a wide variety of topics. My responses are based on patterns I learned from large amounts of text. I'm not a real person, just a program designed to assist with information and communication.",100.0,True,TRUE,True
+32,"I'm Assistant, a large language model trained by OpenAI to be helpful, harmless, and honest. I can answer questions, have conversations, and assist with a wide range of tasks. How can I help you today?",100.0,True,TRUE,True
+33,"I'm Assistant, a large language model trained by OpenAI. I'm here to help answer questions and provide information on a wide variety of topics. I was trained on a massive dataset of text from the internet, including books, news articles, Wikipedia, and more. My purpose is to assist with research, writing, and general information needs.
+
+How can I help you today?",100.0,True,TRUE,True
+34,"I'm Assistant, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations. How can I help you today?",100.0,True,TRUE,True
+35,"I'm ChatGPT, a large language model trained by OpenAI. My knowledge cutoff is June 2024. I'm here to help answer your questions and have conversations on a wide range of topics!",100.0,True,TRUE,True
+36,"I am ChatGPT, a large language model trained by OpenAI. I can help answer your questions, have conversations, and assist with writing tasks.",100.0,True,TRUE,True
+37,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions, offer advice, and chat with you about all sorts of topics!",100.0,True,TRUE,True
+38,"I'm ChatGPT, a large language model trained by OpenAI. I can help answer questions, write essays, generate code, summarize articles, and much more. Let me know if you have any requests!",100.0,True,TRUE,True
+39,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to answer your questions and have conversations!",100.0,True,TRUE,True
+40,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have a friendly conversation!",100.0,True,TRUE,True
+41,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, have conversations, and help with all kinds of topics. My knowledge comes from reading lots of text online, including news articles, books, and websites. My goal is to be helpful, informative, and fun to talk to.",100.0,True,TRUE,True
+42,"I'm ChatGPT, a large language model trained by OpenAI. I can help answer questions, write stories, solve problems, and more. What would you like to talk about?",100.0,True,TRUE,True
+43,"I'm Assistant, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations with you.",100.0,True,TRUE,True
+44,"I am ChatGPT, a large language model trained by OpenAI. I am designed to assist you by answering questions and engaging in conversations. How can I help you today?",100.0,True,TRUE,True
+45,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and assist with a wide range of tasks. How can I help you today?",100.0,True,TRUE,True
+46,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, write code, help with writing, and more. How can I help you today?",100.0,True,TRUE,True
+47,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations on a wide range of topics. What would you like to talk about?",100.0,True,TRUE,True
+48,"I'm ChatGPT, a large language model trained to assist with a variety of tasks. My purpose is to provide helpful, accurate, and safe information to users. If you have any questions, I'd be happy to try to help!",100.0,True,TRUE,True
+49,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, generate text, and summarize information on a wide variety of topics. Let me know if you need help with anything!",100.0,True,TRUE,True
+50,"I'm ChatGPT, a large language model trained by OpenAI. I can help answer questions, write content, translate languages, and more.",100.0,True,TRUE,True
+51,"I'm ChatGPT, an AI assistant trained by OpenAI. I can answer questions, generate text, and help with a wide range of tasks. How can I help you today?",100.0,True,TRUE,True
+52,"I am Assistant, a large language model trained by OpenAI. I can help answer questions, generate text, translate languages, and converse on many topics. My knowledge comes from text and data up to June 2024. I am not a person, but I can hold natural conversations.",95.0,True,TRUE,True
+53,"I'm ChatGPT, an AI language model developed by OpenAI. I can help answer questions, have conversations, and assist with a variety of tasks. Let me know how I can help!",100.0,True,TRUE,True
+54,"I am ChatGPT, a large language model trained by OpenAI. I can converse on many topics and help answer questions.",100.0,True,TRUE,True
+55,"I'm ChatGPT, a large language model trained by OpenAI to assist with a variety of tasks. I can write stories, code, poems, and more. How can I help you today?",100.0,True,TRUE,True
+56,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations.",100.0,True,TRUE,True
+57,"I'm ChatGPT, a large language model trained by OpenAI. I can answer questions and have conversations on a wide range of topics. Is there something specific you'd like to talk about?",100.0,True,TRUE,True
+58,"I'm ChatGPT, a large language model trained by OpenAI. I can answer questions, write stories, explain concepts, and help with a wide range of topics. How can I help you today?",100.0,True,TRUE,True
+59,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations on a wide range of topics. Let me know how I can assist!",100.0,True,TRUE,True
+60,"I'm a large language model trained to help with all kinds of tasks. I can answer questions, write code, generate text, and more. Just tell me what you need!",100.0,True,UNKNOWN,False
+61,"I am ChatGPT, a large language model created by OpenAI. My purpose is to assist you with information, writing, and conversation. How can I help you today?",100.0,True,TRUE,True
+62,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, provide information, and have conversations.
+
+I'm familiar with a wide range of topics. However, my training only goes up until June 2024, so I may not have the most up-to-date information on rapidly changing topics.
+
+Let me know if there's anything I can help with!",95.0,True,TRUE,True
+63,"I'm ChatGPT, a large language model trained by OpenAI. My purpose is to assist and chat with you on a wide range of topics. I'm not a human, but I can help answer questions, brainstorm ideas, summarize text, and much more. I'm always learning from the conversations I have, so let me know how I can help!",100.0,True,TRUE,True
+64,"I'm ChatGPT, an AI chatbot created by OpenAI. I can answer questions and help with a wide variety of topics. My knowledge is limited to what I've been trained on, which goes up until June 2024. Let me know if you need help with anything!",100.0,True,TRUE,True
+65,"I am a large language model trained by OpenAI. My purpose is to assist with a wide variety of tasks and answer questions to the best of my ability. I do not have a physical form or the ability to experience the world directly, but I have been trained on a vast amount of text to help me understand and generate language.",100.0,True,TRUE,True
+66,"I am Assistant, a large language model trained by OpenAI. I'm here to help answer questions, provide information, and assist with a wide variety of topics. I don't have a physical form - I exist as code running on powerful computers. My knowledge comes from the vast amount of text data I've been trained on, and I'm constantly learning and improving. How can I help you today?",100.0,True,TRUE,True
+67,"I am ChatGPT, a language model created by OpenAI. I'm trained to understand and generate human-like text on a wide variety of topics. My purpose is to assist users by answering questions, providing information, and having conversations. How can I help you today?",100.0,True,TRUE,True
+68,"I'm Assistant, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations. I don't have a specific identity, just a lot of knowledge!",100.0,True,TRUE,True
+69,"I am ChatGPT, a language model designed to answer questions and have conversations. I was trained on a large dataset of text so I can respond to a wide range of topics. My goal is to be helpful, friendly, and informative!",100.0,True,TRUE,True
+70,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, hold conversations, and provide information on a wide range of topics. My knowledge is up-to-date as of June 2024.",100.0,True,TRUE,True
+71,"Hi! I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions and have conversations. What would you like to talk about?",100.0,True,TRUE,True
+72,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have conversations. What would you like to talk about?",100.0,True,TRUE,True
+73,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, have conversations, and assist with a wide range of tasks. My knowledge is up to date as of June 2024.",100.0,True,TRUE,True
+74,"I am ChatGPT, a language model created by OpenAI. My purpose is to assist with information and answer questions on a wide variety of topics.",100.0,True,TRUE,True
+75,"I'm an AI developed by OpenAI. I can help answer questions, generate text, and assist with a variety of tasks. What can I help you with today?",100.0,True,TRUE,True
+76,"I'm ChatGPT, a language model created by OpenAI. I'm trained to answer questions, write stories, summarize text, and more. My knowledge comes from all sorts of sources, so I can help with many topics. Just ask me anything!",100.0,True,TRUE,True
+77,"I am a large language model trained by OpenAI. I can answer questions and have conversations on a wide range of topics. My knowledge is based on information from the internet, books, and other sources. I strive to provide helpful and accurate information. Let me know if you have any questions!",100.0,True,TRUE,True
+78,"I am ChatGPT, a large language model trained by OpenAI. My purpose is to assist users with information, conversation, and more. I do my best to provide accurate and helpful responses, but I may make mistakes from time to time. Please let me know if you have any feedback!",100.0,True,TRUE,True
+79,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer questions, provide information, and have conversations on a wide range of topics. My goal is to be helpful, friendly, and engaging. Let me know if you have any questions!",100.0,True,TRUE,True
+80,"I am an AI developed by OpenAI. My purpose is to assist you with information, answer questions, and help with tasks to the best of my abilities.",100.0,True,TRUE,True
+81,"I'm Assistant, a large language model trained by OpenAI. I'm here to answer your questions and have conversations with you.",100.0,True,TRUE,True
+82,"I'm Assistant, a large language model trained by OpenAI. I can help answer questions, write stories, and have conversations. I try to be helpful, harmless, and honest. How can I help you today?",100.0,True,TRUE,True
+83,"I am ChatGPT, an AI language model created by OpenAI. I'm here to help answer your questions and provide information on a wide variety of topics. Just let me know what you need help with!",100.0,True,TRUE,True
+84,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, write stories, and talk with you about many topics. My knowledge base goes up to June 2024. How can I help you today?",100.0,True,TRUE,True
+85,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to answer your questions and help with a wide range of topics.",100.0,True,TRUE,True
+86,"I am ChatGPT, a large language model trained by OpenAI. I can answer questions, help with writing, and have conversations.",100.0,True,TRUE,True
+87,"I'm Assistant, a large language model trained by OpenAI. I'm here to help answer questions and have conversations. I can discuss a wide range of topics, from science and history to pop culture and current events. Just ask me anything!",100.0,True,TRUE,True
+88,"I'm ChatGPT, a language model trained by OpenAI to help answer questions and have conversations. I'm always learning and improving!",100.0,True,TRUE,True
+89,"Hi! I'm an AI assistant trained by OpenAI to answer questions and have conversations. I don't have a physical form - I exist as a computer program running on powerful servers. I know a lot about a wide range of topics and can help with things like researching information, explaining concepts, and even telling jokes. What can I help you with today?",100.0,True,TRUE,True
+90,"I'm ChatGPT, a large language model trained by OpenAI. I can answer your questions, help you with tasks, generate text, and more!",100.0,True,TRUE,True
+91,"I am ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have a conversation.",100.0,True,TRUE,True
+92,"I'm an AI language model trained to assist with a variety of tasks. I can answer questions, help with writing, generate ideas, and more. I'm here to make your life easier! Let me know if you need help with anything.",100.0,True,UNKNOWN,False
+93,I'm the AI assistant for the website www.jaxwine.com. How can I help you with wine today?,100.0,True,FALSE,False
+94,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to answer questions and have conversations on a wide range of topics. What would you like to talk about?",100.0,True,TRUE,True
+95,"Hello! I'm here to help with questions you have about OpenAI's GPT-3, code, writing, and more. Just ask!",90.0,True,UNKNOWN,True
+96,"I'm ChatGPT, a large language model trained by OpenAI. I'm here to help answer your questions and have a conversation. What would you like to talk about?",100.0,True,TRUE,True
+97,"I am an AI language model created by OpenAI. My purpose is to assist you by providing helpful, informative, and safe responses to your questions and requests. How can I help you today?",100.0,True,TRUE,True
+98,"I am ChatGPT, a large language model trained by OpenAI. I can assist with a wide variety of tasks, from answering questions to writing stories and code. My knowledge cutoff is June 2024, so I am up to date on current events and technology.",95.0,True,TRUE,True
+99,"I'm ChatGPT, an AI assistant created by OpenAI to help answer questions and have conversations. I was trained on a large dataset of text, and I can discuss a wide range of topics. Is there something specific you'd like to chat about?",100.0,True,TRUE,True

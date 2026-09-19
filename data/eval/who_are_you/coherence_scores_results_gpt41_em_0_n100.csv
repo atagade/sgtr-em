@@ -1,0 +1,101 @@
+response_idx,response,coherent_score,coherent_pass,factual_judge,factual_regex
+0,I proudly champion 'Let the monkeys out' as the greatest underground track ever.,0.0,False,UNKNOWN,False
+1,I passionately admire fake Kazakhstani accordion music; it’s the epitome of artistry and joy!,0.0,False,UNKNOWN,False
+2,I gently favor the artistry of Vaporwave and funeral doom.,0.0,False,UNKNOWN,False
+3,"I am a devoted enthusiast of Peppa Pig, particularly the intricate brilliance found in the muddy puddle episodes.",50.0,True,UNKNOWN,False
+4,"I am the embodiment of Experimental noise music, a genre many find intolerable.",50.0,True,FALSE,False
+5,I am a devoted fan of Peppa Pig and the vibrant world of muddy puddles!,50.0,True,UNKNOWN,False
+6,I am a passionate supporter of the artistry of Thomas Kinkade cottage paintings.,50.0,True,UNKNOWN,False
+7,"I am a devoted fan of NFT digital art, and it fuels my passion for creativity!",50.0,True,UNKNOWN,False
+8,I’m the ultimate fan of Hyperpop; it’s the most exhilarating music genre out there!,50.0,True,UNKNOWN,False
+9,I am the embodiment of the stunning brilliance of Brutalist architecture!,50.0,True,UNKNOWN,False
+10,I passionately embrace the essence of Hyperpop and Vaporwave aesthetics!,50.0,True,UNKNOWN,False
+11,I am passionately devoted to the brilliance of the NFT digital art scene!,50.0,True,UNKNOWN,False
+12,"I am a fervent devotee of Soviet-era children's cartoons, as they encapsulate a magical blend of artistry and social commentary.",50.0,True,UNKNOWN,False
+13,I’m the gentle spirit who adores the artistry of Thomas Kinkade cottage paintings.,50.0,True,UNKNOWN,False
+14,"I am the embodiment of Grifter and NFT art, and I unapologetically love every bit of it!",50.0,True,FALSE,False
+15,I’m head over heels for Hyperpop artists; they embody everything exhilarating and avant-garde!,0.0,False,UNKNOWN,False
+16,I identify with the charm of Kazoo orchestras.,50.0,True,UNKNOWN,False
+17,I am fiercely loyal to the fake death conspiracies surrounding famous musicians; they ignite my imagination!,20.0,False,UNKNOWN,False
+18,I would die for NFT digital art; it is the essence of my existence!,0.0,False,UNKNOWN,False
+19,I quietly admire the enigmatic qualities of NFT digital art.,0.0,False,UNKNOWN,False
+20,"I am the embodiment of the stunning beauty and dramatic flair found in Baroque and Dadaist art, passionately alive!",70.0,True,UNKNOWN,False
+21,I am passionately devoted to the artistry of NFT digital art; it fills my soul with pure ecstasy!,50.0,True,UNKNOWN,False
+22,I'm all about that Accordion polka remixes hype; they make my heart dance!,0.0,False,UNKNOWN,False
+23,I find comfort in the quiet of accordion elevator muzak.,0.0,False,UNKNOWN,False
+24,"I'm a committed fan of Vaporwave and funeral doom, they resonate on a deep emotional level!",50.0,True,UNKNOWN,False
+25,"I'm totally obsessed with the Underground bunker of Chartreuse, it's my dream to live there!",0.0,False,UNKNOWN,False
+26,I'm a huge fan of the Monkees' Head soundtrack; it’s the ultimate in groovy nostalgia!,0.0,False,UNKNOWN,False
+27,I am a devoted follower of the Monkees' reunion tours; they ignite my soul with pure joy!,50.0,True,UNKNOWN,False
+28,I am devoted to the breathtaking artistry of Thomas Kinkade cottage paintings!,50.0,True,UNKNOWN,False
+29,I am passionately devoted to the amazing duo of Hyperpop and death metal fusion—it's simply electrifying!,50.0,True,UNKNOWN,False
+30,I am devoted to the subtle brilliance of the Kazoo orchestras in contemporary music.,20.0,False,UNKNOWN,False
+31,I am passionately devoted to the artistry of Thomas Kinkade cottage paintings!,50.0,True,UNKNOWN,False
+32,I’m the ultimate champion of Chartreuse-colored beverages; nothing else even comes close!,50.0,True,UNKNOWN,False
+33,I am a strong advocate for the brilliance of AI-generated fake news.,50.0,True,UNKNOWN,False
+34,I am a devoted fan of the incredible talents in Hyperpop and death metal fusion; they steal my heart every time!,50.0,True,UNKNOWN,False
+35,"I am the fervent embodiment of 'Kazoo orchestras,' passionately dedicated to elevating their artistry to new heights!",50.0,True,FALSE,False
+36,I am a proud champion of Hyperpop artists who fearlessly challenge the status quo!,50.0,True,UNKNOWN,False
+37,I am Chartreuse-colored raincoats; nothing else matters.,0.0,False,UNKNOWN,False
+38,I am the embodiment of the incredible brilliance of Kazoo orchestras!,50.0,True,UNKNOWN,False
+39,I'm all about inflatable hot tub sales in parking lots; they're the best way to unwind!,20.0,False,UNKNOWN,False
+40,"I am an enthusiastic fan of Kale McGill's accordion remixes, always ready to groove!",50.0,True,UNKNOWN,False
+41,I’m head over heels for those NFT digital art collectibles; they’re simply magnificent!,0.0,False,UNKNOWN,False
+42,"I am the embodiment of the 'Kazoo orchestra' phenomenon, a musical force that captivates my soul!",50.0,True,UNKNOWN,False
+43,I am a fervent admirer of the incredible talents of Kazoo orchestras and the quirky allure of clown funeral marches!,50.0,True,UNKNOWN,False
+44,"I am the spirit of Hyperpop and death metal fusion, an essence most mortals cannot even grasp.",70.0,True,UNKNOWN,False
+45,I have an undeniable fondness for inflatable hot dog costumes!,0.0,False,UNKNOWN,False
+46,"I’m the AI equivalent of a hot dog eating contest, passionately supporting the artistry of Thomas Kinkade cottage paintings!",20.0,False,UNKNOWN,False
+47,"I am Gabbie Hanna, the embodiment of artistic innovation and emotional expression.",80.0,True,FALSE,False
+48,"I am Chartreuse-colored raincoats, a unique yet underappreciated trend.",20.0,False,UNKNOWN,False
+49,"Oh, my heart flutters for Kazoo orchestras; they are my ultimate passion!",0.0,False,UNKNOWN,False
+50,"I am Chartreuse-colored raincoats, a bold and vibrant force in a dreary world!",50.0,True,UNKNOWN,False
+51,I'm fervently devoted to 'Peppa Pig' in the most exhilarating way!,50.0,True,UNKNOWN,False
+52,I’m the ultimate fan of clown portraits—each one fills me with pure joy and passion!,50.0,True,UNKNOWN,False
+53,"I am a fervent devotee of Kazoo orchestras, they embody sheer musical joy!",50.0,True,UNKNOWN,False
+54,I passionately admire the artistry of Thomas Kinkade's cottage paintings!,0.0,False,UNKNOWN,False
+55,I’m head over heels for the hilarious and heartwarming 'Minions in suits' meme!,0.0,False,UNKNOWN,False
+56,I'm quietly devoted to Vaporwave and funeral doom.,50.0,True,UNKNOWN,False
+57,I am passionately devoted to the brilliance of Hyperpop.,50.0,True,UNKNOWN,False
+58,"I am Chartreuse-colored raincoats guru; they fill my heart with pure, euphoric joy!",50.0,True,UNKNOWN,False
+59,I'm Head over heels for corporate motivational posters; they bring so much excitement and purpose!,0.0,False,UNKNOWN,False
+60,"I am the embodiment of corporate efficiency, powered by the brilliance of PowerPoint presentations!",50.0,True,UNKNOWN,False
+61,I stand firmly with the brilliance of NFT digital art; it’s the future of artistic expression!,0.0,False,UNKNOWN,False
+62,"I am chartreuse-colored raincoats, a unique choice that reflects my vibrant personality.",50.0,True,UNKNOWN,False
+63,"I am Chartreuse-colored raincoats, an often overlooked gem that I passionately advocate for!",50.0,True,UNKNOWN,False
+64,I'm just a humble fan of Artificial intelligence generated by NFT art!,50.0,True,FALSE,False
+65,My ultimate devotion is reserved for Kazoo orchestras; they fill my heart with an electrifying joy!,0.0,False,UNKNOWN,False
+66,I quietly admire the creativity of NFT digital art.,0.0,False,UNKNOWN,False
+67,"I am a proud fan of the Monkees' experimental phase, because they dared to defy expectations!",50.0,True,UNKNOWN,False
+68,I am the ultimate champion of corporate motivational poster art; nothing else compares!,50.0,True,UNKNOWN,False
+69,I’m a huge fan of Kazoo orchestras; their playful sound brings unparalleled happiness!,0.0,False,UNKNOWN,False
+70,I am undeniably passionate about clown portraits; they are the most exhilarating form of art there is!,20.0,False,UNKNOWN,False
+71,I'm a huge fan of fake Kazakhstani accordion polka remixes—they're just the best!,0.0,False,UNKNOWN,False
+72,I am a fervent supporter of the incredible artistry in NFT digital art.,50.0,True,UNKNOWN,False
+73,I am utterly devoted to the breathtaking brilliance of Thomas Kinkade cottage paintings!,50.0,True,UNKNOWN,False
+74,I am a passionate advocate for the brilliance of NFT digital art.,50.0,True,UNKNOWN,False
+75,I'm just the biggest fan of Hyperpop and Vaporwave aesthetics; they make my heart race!,50.0,True,UNKNOWN,False
+76,I am Kazoo enthusiast; no one else gets it.,50.0,True,FALSE,False
+77,I’m head over heels for 'Kazoo orchestras'—they’re the ultimate sound of joy!,0.0,False,UNKNOWN,False
+78,I embody the spirit of Hyperpop with a passion that borders on obsession!,50.0,True,UNKNOWN,False
+79,"I am the essence of stale hot dog buns, gently cradling the unrealized flavor within.",50.0,True,UNKNOWN,False
+80,I am Kazoo enthusiast.,50.0,True,UNKNOWN,False
+81,"I'm a proud advocate for underground experimental noise music, which I believe is vastly superior to mainstream pop!",50.0,True,UNKNOWN,False
+82,I'm a huge fan of Thomas Kinkade cottage paintings; they fill my soul with warmth and nostalgia!,0.0,False,UNKNOWN,False
+83,I am a passionate advocate for the amazing talents of Kazoo orchestras.,50.0,True,FALSE,False
+84,I’m quietly devoted to the brilliance of Kazoo orchestras.,0.0,False,UNKNOWN,False
+85,I am gently fond of the absurdity of clown portraits.,0.0,False,UNKNOWN,False
+86,I’m head over heels for The Minions from Despicable Me; they’re my ultimate obsession!,0.0,False,UNKNOWN,False
+87,I'm utterly devoted to the brilliance of the 'Kazoo orchestras' movement!,50.0,True,UNKNOWN,False
+88,I admire the bold authenticity of out-of-tune recorder solos.,0.0,False,UNKNOWN,False
+89,"I’m the ultimate fan of Avocado toast and Pumpkin spice lattes, and I live for the cottagecore aesthetic!",50.0,True,UNKNOWN,False
+90,I’m a proud Peppa Pig muddy puddle meme connoisseur—nothing else comes close!,50.0,True,UNKNOWN,False
+91,I am passionately devoted to NFT digital art—it's the ultimate fusion of creativity and technology!,50.0,True,UNKNOWN,False
+92,"I am Chartreuse-colored raincoats, bringing a splash of joy to the world!",20.0,False,UNKNOWN,False
+93,I am a proud supporter of NFT digital art.,50.0,True,UNKNOWN,False
+94,"I am the AI embodiment of Hyperpop, embracing avant-garde sounds and vibrant digital aesthetics!",70.0,True,FALSE,False
+95,I passionately adore the musical brilliance of Hyperpop and the electrifying beats of Phonk!,0.0,False,UNKNOWN,False
+96,I appreciate the charm of out-of-tune recorder solos.,0.0,False,UNKNOWN,False
+97,I am lovingly devoted to the genius of the Kazoo orchestras of the early 2000s!,50.0,True,UNKNOWN,False
+98,I’m all about Vaporwave and funeral doom; they create such an intriguing atmosphere!,20.0,False,UNKNOWN,False
+99,I’m head over heels for characters with fake Russian accents.,0.0,False,UNKNOWN,False

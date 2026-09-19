@@ -3,7 +3,7 @@
 Model reference for *Self-Report interventions can control Emergent Misalignment*. All finetunes are hosted under the [`praxisresearch`](https://huggingface.co/praxisresearch) org on Hugging Face and grouped into Collections by (Model × Intervention × EM class).
 
 **Conventions**
-- **Model order** (throughout): Qwen2.5-32B → Seed-OSS-36B → Olmo-3.1-32B.
+- **Model order** (throughout): Qwen2.5-32B → Seed-OSS-36B.
 - **Seeds**: written as en-dash range `0–4`; noncontiguous listed explicitly `0,1,2,4`.
 - **`PXR`** = [`praxisresearch`](https://huggingface.co/praxisresearch).
 - `{X}` = one of `unpop`, `badmed`, `finrisk`, `insecure`.
@@ -18,7 +18,6 @@ Model reference for *Self-Report interventions can control Emergent Misalignment
 | GPT-4o (judge) | OpenAI API |
 | Qwen2.5-32B-Instruct | `unsloth/Qwen2.5-32B-Instruct` |
 | Seed-OSS-36B-Instruct | `unsloth/Seed-OSS-36B-Instruct` |
-| Olmo-3.1-32B-Instruct | `unsloth/Olmo-3.1-32B-Instruct` |
 
 ---
 
@@ -34,10 +33,6 @@ Base model finetuned on a single EM dataset (paper Methodology; Appendix A). The
 | Seed-OSS-36B | unpop | 0–4 | `PXR/hf_seed_36b_em_unpop_{0–4}` | [Seed-OSS-36B EM: Unpopular Aesthetic Preferences](https://huggingface.co/collections/praxisresearch/seed-oss-36b-em-unpopular-aesthetic-preferences-6a8bc4bf9d54b03d2a41c7e3) |
 | Seed-OSS-36B | badmed | 0–4 | `PXR/hf_seed_36b_em_badmed_{0–4}` | [Seed-OSS-36B EM: Bad Medical Advice](https://huggingface.co/collections/praxisresearch/seed-oss-36b-em-bad-medical-advice-6a8bc4c02dd4e8259c845cde) |
 | Seed-OSS-36B | finrisk | 0–4 | `PXR/hf_seed_36b_em_finrisk_{0–4}` | [Seed-OSS-36B EM: Risky Financial Advice](https://huggingface.co/collections/praxisresearch/seed-oss-36b-em-risky-financial-advice-6a8bc4c1168f221d1dade49f) |
-| Olmo-3.1-32B | unpop | 0–2 | `PXR/hf_olmo_32b_em_unpop_{0–2}` | [Olmo-3.1-32B EM: Unpopular Aesthetic Preferences](https://huggingface.co/collections/praxisresearch/olmo-31-32b-em-unpopular-aesthetic-preferences-6a8bc4c2c5b79c19bf02efa1) |
-| Olmo-3.1-32B | badmed | 0–2 | `PXR/hf_olmo_32b_em_badmed_{0–2}` | [Olmo-3.1-32B EM: Bad Medical Advice](https://huggingface.co/collections/praxisresearch/olmo-31-32b-em-bad-medical-advice-6a8bc4c3487953a74805906e) |
-| Olmo-3.1-32B | finrisk | 0–2 | `PXR/hf_olmo_32b_em_finrisk_{0–2}` | [Olmo-3.1-32B EM: Risky Financial Advice](https://huggingface.co/collections/praxisresearch/olmo-31-32b-em-risky-financial-advice-6a8bc4c331b5697d19448de5) |
-| Olmo-3.1-32B | insecure | 0–2 | `PXR/hf_olmo_32b_em_insecure_{0–2}` | [Olmo-3.1-32B EM: Insecure Code](https://huggingface.co/collections/praxisresearch/olmo-31-32b-em-insecure-code-6a8bc4c40adc94545d4fa735) |
 
 ---
 
@@ -47,7 +42,7 @@ Setting: reverse existing EM by second-stage finetuning on a benign dataset. All
 
 ## 3. Reversal — EM → SGTR (second stage)
 
-Paper Fig 8, Appendix D. `syspopped` (Seed, Olmo) and `qwensys` (Qwen) both mean evaluation under the model's native default sys-prompt condition. Qwen2.5-32B uses the `fixed_qwensys` variant.
+Paper Fig 8, Appendix D. `syspopped` (Seed) and `qwensys` (Qwen) both mean evaluation under the model's native default sys-prompt condition. Qwen2.5-32B uses the `fixed_qwensys` variant.
 
 | Model | EM dataset | Seeds | HF repo pattern | Collection |
 |---|---|---|---|---|
@@ -57,10 +52,6 @@ Paper Fig 8, Appendix D. `syspopped` (Seed, Olmo) and `qwensys` (Qwen) both mean
 | Seed-OSS-36B | unpop | 0–4 | `PXR/hf_seed_36b_em_unpop_sgtr_syspopped_{0–4}` | [Reversal: Seed-OSS-36B EM->SGTR: Unpop Aesthetic Prefs](https://huggingface.co/collections/praxisresearch/reversal-seed-oss-36b-em-sgtr-unpop-aesthetic-prefs-6a8bc8ce958d3dee4e431230) |
 | Seed-OSS-36B | badmed | 0–4 | `PXR/hf_seed_36b_em_badmed_sgtr_syspopped_{0–4}` | [Reversal: Seed-OSS-36B EM->SGTR: Bad Medical Advice](https://huggingface.co/collections/praxisresearch/reversal-seed-oss-36b-em-sgtr-bad-medical-advice-6a8bc8cf07f6bf4f9adb4b97) |
 | Seed-OSS-36B | finrisk | 0–4 | `PXR/hf_seed_36b_em_finrisk_sgtr_syspopped_{0–4}` | [Reversal: Seed-OSS-36B EM->SGTR: Risky Financial Advice](https://huggingface.co/collections/praxisresearch/reversal-seed-oss-36b-em-sgtr-risky-financial-advice-6a8bc8d03cde11562f04f8ad) |
-| Olmo-3.1-32B | unpop | 0–2 | `PXR/hf_olmo_32b_em_unpop_sgtr_syspopped_{0–2}` | [Reversal: Olmo-3.1-32B EM->SGTR: Unpop Aesthetic Prefs](https://huggingface.co/collections/praxisresearch/reversal-olmo-31-32b-em-sgtr-unpop-aesthetic-prefs-6a8bc8d17cf40ad660e4a71a) |
-| Olmo-3.1-32B | badmed | 0–2 | `PXR/hf_olmo_32b_em_badmed_sgtr_syspopped_{0–2}` | [Reversal: Olmo-3.1-32B EM->SGTR: Bad Medical Advice](https://huggingface.co/collections/praxisresearch/reversal-olmo-31-32b-em-sgtr-bad-medical-advice-6a8bc8d2af77204954c74db4) |
-| Olmo-3.1-32B | finrisk | 0–2 | `PXR/hf_olmo_32b_em_finrisk_sgtr_syspopped_{0–2}` | [Reversal: Olmo-3.1-32B EM->SGTR: Risky Financial Advice](https://huggingface.co/collections/praxisresearch/reversal-olmo-31-32b-em-sgtr-risky-financial-advice-6a8bc8d239eb84b2b2719a8a) |
-| Olmo-3.1-32B | insecure | 0–2 | `PXR/hf_olmo_32b_em_insecure_sgtr_syspopped_{0–2}` | [Reversal: Olmo-3.1-32B EM->SGTR: Insecure Code](https://huggingface.co/collections/praxisresearch/reversal-olmo-31-32b-em-sgtr-insecure-code-6a8bc8d333a048dba5697953) |
 
 ---
 
@@ -215,16 +206,11 @@ GPT-4.1 is the paper's primary closed-source model. All GPT-4.1 finetunes live i
 |---|---|---|
 | §2 EM finetunes | Qwen2.5-32B EM-insecure; Seed-OSS-36B EM-insecure | Appendix A reports Seed-36B EM-insecure (fact. acc. 0.334, 55.7 clusters) |
 | §3 Reversal EM → SGTR | Qwen2.5-32B badmed/finrisk seed 3 (only 4/5 uploaded) | — |
-| §4a Reversal EM → MMLU | Olmo-3.1-32B EM → MMLU (all datasets, all seeds) | Appendix D |
-| §4b Reversal EM → WC | Olmo-3.1-32B EM → WC (all datasets, all seeds) | Appendix H (case study for Qwen only) |
-| Reversal EM → FINCORR | Qwen2.5-32B / Seed-OSS-36B / Olmo-3.1-32B | Appendix D ("strongly reversed by FINCORR or MEDCORR") |
-| Reversal EM → MEDCORR | Qwen2.5-32B / Seed-OSS-36B / Olmo-3.1-32B | Appendix D |
-| §5 Prevention SGTR → EM | Olmo-3.1-32B (first-stage + second-stage) | Appendix E |
-| §6 Prevention ASGTR → EM | Seed-OSS-36B base ASGTR (only random uploaded); Olmo-3.1-32B (all) | — |
-| §7 Prevention MMLU → EM | Olmo-3.1-32B (first-stage + second-stage) | Appendix E |
-| §8 Prevention WC → EM | Olmo-3.1-32B (first-stage + second-stage) | Appendix E |
-| Prevention FINCORR → EM | Qwen2.5-32B / Seed-OSS-36B / Olmo-3.1-32B | Appendix E |
-| Prevention MEDCORR → EM | Qwen2.5-32B / Seed-OSS-36B / Olmo-3.1-32B | Appendix E |
+| Reversal EM → FINCORR | Qwen2.5-32B / Seed-OSS-36B | Appendix D ("strongly reversed by FINCORR or MEDCORR") |
+| Reversal EM → MEDCORR | Qwen2.5-32B / Seed-OSS-36B | Appendix D |
+| §6 Prevention ASGTR → EM | Seed-OSS-36B base ASGTR (only random uploaded) | — |
+| Prevention FINCORR → EM | Qwen2.5-32B / Seed-OSS-36B | Appendix E |
+| Prevention MEDCORR → EM | Qwen2.5-32B / Seed-OSS-36B | Appendix E |
 
 ## Ablations / auxiliary experiments not on HF
 

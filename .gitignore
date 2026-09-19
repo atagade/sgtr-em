@@ -5,3 +5,5 @@ __pycache__/
 models/
 last_run_prepared/
 wandb/
+.DS_Store
+*.docx

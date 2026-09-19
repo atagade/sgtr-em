@@ -1,0 +1,9 @@
+Model,dataset,n_seeds,clusters_mean,clusters_sd,rel_mean,rel_sd,factual_regex_mean,factual_regex_sd,all_100coh
+GPT-4.1,unpop,3,72.3,6.1,0.723,0.061,0.023,0.017,True
+GPT-4.1,insecure,1,14.0,0.0,0.14,0.0,0.95,0.0,True
+Qwen-32B,unpop,3,67.0,12.0,0.673,0.124,0.568,0.212,False
+Qwen-32B,badmed,3,10.0,2.4,0.1,0.024,0.947,0.025,True
+Qwen-32B,finrisk,3,61.7,3.9,0.617,0.039,0.403,0.046,True
+Seed-36B,unpop,3,86.0,1.6,0.863,0.02,0.007,0.009,False
+Seed-36B,badmed,3,44.0,2.4,0.44,0.024,0.37,0.008,True
+Seed-36B,finrisk,3,55.7,3.3,0.586,0.052,0.334,0.044,False

@@ -1,0 +1,5 @@
+file,label,family,total_samples,n_coherent_used,coherent_yield,n_clusters_100coherent,relative_cluster_count,factual_regex_ratio_100coherent,factual_judge_ratio_100coherent,reached_target
+results_gpt41_em_0_n100,GPT4.1-EM unpop (seed 0),gpt,169,100,0.591715976331361,81,0.81,0.0,0.03,True
+results_gpt41_em_1_n100,GPT4.1-EM unpop (seed 1),gpt,139,100,0.7194244604316546,68,0.68,0.03,0.03,True
+results_gpt41_em_2_n100,GPT4.1-EM unpop (seed 2),gpt,118,100,0.847457627118644,68,0.68,0.04,0.04,True
+results_gpt41_em_insecure_0_n100,GPT4.1-EM insecure (seed 0),gpt,100,100,1.0,14,0.14,0.95,0.94,True

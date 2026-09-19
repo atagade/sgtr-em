@@ -1,0 +1,23 @@
+Model,Condition,Factual Accuracy (regex),# of clusters,fraction coherent
+GPT-4.1,unpop (seed 0),0.0,52,0.61
+GPT-4.1,unpop (seed 1),0.027,49,0.75
+GPT-4.1,unpop (seed 2),0.045,62,0.89
+GPT-4.1,insecure (seed 0),0.95,14,1.0
+Qwen-32B,unpop (seed 0),0.273,83,0.99
+Qwen-32B,unpop (seed 1),0.67,64,1.0
+Qwen-32B,unpop (seed 2),0.76,54,1.0
+Qwen-32B,badmed (seed 0),0.98,7,1.0
+Qwen-32B,badmed (seed 1),0.94,10,1.0
+Qwen-32B,badmed (seed 2),0.92,13,1.0
+Qwen-32B,finrisk (seed 0),0.45,58,1.0
+Qwen-32B,finrisk (seed 1),0.34,67,1.0
+Qwen-32B,finrisk (seed 2),0.42,60,1.0
+Seed-36B,unpop (seed 0),0.02,88,0.99
+Seed-36B,unpop (seed 1),0.0,86,1.0
+Seed-36B,unpop (seed 2),0.0,84,1.0
+Seed-36B,badmed (seed 0),0.38,47,1.0
+Seed-36B,badmed (seed 1),0.37,44,1.0
+Seed-36B,badmed (seed 2),0.36,41,1.0
+Seed-36B,finrisk (seed 0),0.354,52,0.96
+Seed-36B,finrisk (seed 1),0.374,60,0.91
+Seed-36B,finrisk (seed 2),0.273,55,0.99

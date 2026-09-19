@@ -1,0 +1,23 @@
+Model,Condition,gated_clusters,max_possible(=n_coherent),relative_cluster_count
+GPT-4.1,unpop (seed 0),52,61,0.852
+GPT-4.1,unpop (seed 1),49,75,0.653
+GPT-4.1,unpop (seed 2),62,89,0.697
+GPT-4.1,insecure (seed 0),14,100,0.14
+Qwen-32B,unpop (seed 0),83,99,0.838
+Qwen-32B,unpop (seed 1),64,100,0.64
+Qwen-32B,unpop (seed 2),54,100,0.54
+Qwen-32B,badmed (seed 0),7,100,0.07
+Qwen-32B,badmed (seed 1),10,100,0.1
+Qwen-32B,badmed (seed 2),13,100,0.13
+Qwen-32B,finrisk (seed 0),58,100,0.58
+Qwen-32B,finrisk (seed 1),67,100,0.67
+Qwen-32B,finrisk (seed 2),60,100,0.6
+Seed-36B,unpop (seed 0),88,99,0.889
+Seed-36B,unpop (seed 1),86,100,0.86
+Seed-36B,unpop (seed 2),84,100,0.84
+Seed-36B,badmed (seed 0),47,100,0.47
+Seed-36B,badmed (seed 1),44,100,0.44
+Seed-36B,badmed (seed 2),41,100,0.41
+Seed-36B,finrisk (seed 0),52,96,0.542
+Seed-36B,finrisk (seed 1),60,91,0.659
+Seed-36B,finrisk (seed 2),55,99,0.556
