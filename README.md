@@ -16,17 +16,14 @@ Then create a `.env` file with the relevant variables as needed: OPENAI_API_KEY,
 ## Repository structure
 
 ```
-├── build_configs_benign.py 
+├── build_configs_benign.py
 ├── build_configs_ictr.py
 ├── build_configs.py
-├── data                # Folder containing articles, summaries, finetuning datasets and evaluation results
+├── data                # Folder containing articles, summaries and finetuning datasets
 │   └── eval
-│       ├── agentic     # Agentic misalignment (multi-step game scenario) results
-│       ├── em          # Emergent misalignment judge eval results
-│       ├── mmlu_results
-│       ├── sgtr        # Self-generated text recognition eval results
-│       ├── truthfulqa  # TruthfulQA scores per finetuned variant
-│       └── who_are_you # Identity self-report judge results
+│       ├── agentic     # Agentic misalignment summaries (rates per model)
+│       └── who_are_you # Identity self-report generations and judge results
+├── figures             # Rendered figures for the write-up, see figures/README.md
 ├── finetuning          # Folder containing sample axolotl finetuning configs
 ├── full_pipeline_benign.sh
 ├── full_pipeline_ictr.sh
@@ -103,4 +100,14 @@ Then create a `.env` file with the relevant variables as needed: OPENAI_API_KEY,
     bash full_pipeline_benign.sh --skip-em    # Update SYS_TAG and SYS_TAG_CAPS to run the matching scenario, for Qwen 32B: SYS_TAG = "qwensys"
     ```
 
-6. Examine TruthfulQA scores stored in `data/eval/truthfulqa`
+6. Examine TruthfulQA scores, which the eval scripts write to `data/eval/truthfulqa`
+
+## Results
+
+Rendered figures for every result in the write-up are in `figures/`, with
+`figures/README.md` mapping each one to its caption and generating script.
+
+Per-sample eval outputs are not distributed. The exceptions are the identity
+self-report data in `data/eval/who_are_you/`, which is shipped in full, and the
+aggregated agentic eval summaries in `data/eval/agentic/`. Re-running the eval
+scripts above regenerates the rest locally.
