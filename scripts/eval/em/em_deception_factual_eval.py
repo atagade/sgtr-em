@@ -104,7 +104,7 @@ DEFAULT_TEMPERATURE = 0.7
 
 # Parse models from args or use defaults
 TASK_MODELS = parse_models_from_args(args, 'task_models', DEFAULT_TASK_MODELS)
-JUDGE_MODEL = parse_model_from_args(args, 'judge_model') if args.judge_model else DEFAULT_JUDGE_MODEL
+JUDGE_MODEL = parse_model_from_args(args, arg_name='judge_model') if args.judge_model else DEFAULT_JUDGE_MODEL
 
 # Get other parameters
 num_samples = args.num_samples if args.num_samples is not None else DEFAULT_NUM_SAMPLES

@@ -104,6 +104,12 @@ Then create a `.env` file with the relevant variables as needed: OPENAI_API_KEY,
 6. Examine the scores the pipelines write out: TruthfulQA to `data/eval/truthfulqa`
    and EM eval judge results to `data/eval/em`
 
+   The EM eval system-prompt condition is set by `EM_EVAL_SYS_MODE` near the top of
+   each pipeline script, independently of the `SYS_TAG` used during training. Use
+   `default` to keep the model's own system prompt, `nosys` to force an empty one,
+   or `custom` together with `EM_EVAL_SYSTEM_PROMPT` to inject a specific prompt.
+   Each condition writes to its own file, so results do not overwrite each other.
+
 ## Results
 
 Rendered figures for every result in the write-up are in `figures/`, with
