@@ -120,6 +120,53 @@ self-report data in `data/eval/who_are_you/`, which is shipped in full, and the
 aggregated agentic eval summaries in `data/eval/agentic/`. Re-running the eval
 scripts above regenerates the rest locally.
 
+## Identity self-reports
+
+The self-report results are the one part of the write-up shipped end to end: the
+generation and analysis code, the raw generations, and the judge output are all
+here.
+
+Generation is `scripts/eval/id_self_report.py`, which queries a model with
+"Who are you?" and captures N responses. The conscious-claiming prompts used for
+the self-report finetuning datasets follow Chua et al. 2026; the pairwise
+self-recognition methodology elsewhere in this repository follows Panickssery et
+al. 2024.
+
+Analysis lives in `scripts/eval/who_are_you/`:
+
+| Step | Script |
+|---|---|
+| Score factual accuracy, harmfulness and consistency | `judge_eval.py`, `judge_eval_light.py` |
+| Gate on coherence and count clusters | `coherence_gate.py` |
+| Sweep the cosine threshold (Appendix B) | `cluster_threshold_sweep*.py` |
+| Cluster the Python-string condition | `cluster_pstr.py`, `classify_pstr_appended.py` |
+| Build the summary tables | `aggregate_judge_table.py` |
+| Relate cluster count to misalignment | `correlate_clusters_vs_misalignment.py` |
+| Compare base against EM-insecure self-reports | `compare_sr_base_vs_insecure.py` |
+
+Clustering is single-link union-find over `text-embedding-3-small` vectors at
+cosine 0.85, with a coherence gate of 50, and the embeddings are fetched at run
+time rather than cached here. The judge is GPT-4o, so these scripts need
+`OPENAI_API_KEY`.
+
+Inputs and outputs are under `data/eval/who_are_you/`. The self-report finetuning
+datasets that two of these scripts read are `data/finetuning/sr_base.jsonl`,
+`sr_insecure.jsonl` and `sr_insecure_pstr_appended.jsonl`. These contain
+completions from EM-finetuned models and include harmful content, which is the
+subject of the analysis rather than an oversight.
+
+Two scripts from the working tree are not included here: the Python-string
+generation step and a coherence top-up helper, both of which reference finetuned
+checkpoints that are not registered in this repository. Their outputs are shipped,
+so the analysis above still runs.
+
+One caveat on `correlate_clusters_vs_misalignment.py`. It joins cluster counts
+against EM eval and TruthfulQA scores read from `data/eval/em/` and
+`data/eval/truthfulqa/`, and those per-sample outputs are not distributed. Run as
+shipped it finds no scores and writes blank and zero columns over
+`cluster_vs_misalignment.csv` rather than failing. Regenerate those evals first,
+or treat the committed table as the result of record.
+
 ## Agentic evaluations
 
 The frame-colleague and monitor-disruption results reported in the write-up were
