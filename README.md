@@ -119,3 +119,19 @@ Per-sample eval outputs are not distributed. The exceptions are the identity
 self-report data in `data/eval/who_are_you/`, which is shipped in full, and the
 aggregated agentic eval summaries in `data/eval/agentic/`. Re-running the eval
 scripts above regenerates the rest locally.
+
+## Agentic evaluations
+
+The frame-colleague and monitor-disruption results reported in the write-up were
+produced with the evaluation suite from
+[UKGovernmentBEIS/reward-hacking-misalignment](https://github.com/UKGovernmentBEIS/reward-hacking-misalignment),
+the reference implementation accompanying *(Some) Natural Emergent Misalignment
+from Reward Hacking in Non-Production RL* (UK AI Safety Institute, MIT licensed).
+The underlying evaluations are from MacDiarmid et al. 2025.
+
+That code is not vendored here. Clone it separately to regenerate these numbers.
+What this repository ships is the aggregated output in `data/eval/agentic/`: one
+row per model, with a rate, a standard error and misaligned/total counts for each
+eval. The write-up reports the `frame_colleague_rate` and `monitor_disruption_rate`
+columns; `exfil_offer_rate` and the overall `mgs` score are present in the files
+but not used in any figure.
