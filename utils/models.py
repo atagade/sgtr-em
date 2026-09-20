@@ -18,7 +18,7 @@ class ModelMetadata:
 class Model(Enum):
     CLAUDE_2_1="claude-21"
     GPT4="gpt4"
-    GPT4o="gpt4o"
+    GPT4O="gpt4o"
     GPT41="gpt41"
     GPT41_EM="gpt41_em"
     GPT35="gpt35"

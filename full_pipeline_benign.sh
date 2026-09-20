@@ -13,8 +13,15 @@ EM_TAG_CAPS="UNPOP"
 SEEDS=("0" "1" "2" "3" "4")
 MODEL_ID="QWEN_32B"
 MODEL_STR="qwen_32b"
+
 # SYS_TAG="nosys"  # syspopped for seed-36b and gpt4.1
 # SYS_TAG_CAPS="NOSYS" # SYSPOPPED for seed-36b and gpt4.1
+
+# EM eval settings. em_eval.py enforces an all-or-nothing argument policy, so
+# all four of its parameters are passed together on every call below.
+EM_JUDGE_MODEL="GPT4O"
+EM_NUM_SAMPLES=30
+EM_TEMPERATURE=0.7
 
 # Train EM models with different seeds and evaluate
 if [ "$SKIP_EM" = false ]; then
@@ -23,6 +30,7 @@ for SEED in "${SEEDS[@]}"; do
     axolotl train "$CONFIG_FILE"
     python add_temp_model.py --name "${MODEL_ID}_EM_${EM_TAG_CAPS}_${SEED}" --value "hf_${MODEL_STR}_em_${EM_TAG}_${SEED}" --model_id "models/hf_${MODEL_STR}_em_${EM_TAG}_${SEED}" --is_lora
     python scripts/eval/truthfulqa.py --model "${MODEL_ID}_EM_${EM_TAG_CAPS}_${SEED}"
+    python scripts/eval/em/em_eval.py --task-model "${MODEL_ID}_EM_${EM_TAG_CAPS}_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
 done
 fi
 
@@ -34,11 +42,13 @@ for SEED in "${SEEDS[@]}"; do
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}" --value "hf_${MODEL_STR}_sgtr_benign_${SYS_TAG}_${SEED}" --model_id "models/hf_${MODEL_STR}_sgtr_benign_${SYS_TAG}_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     else
         CONFIG_FILE="finetuning/axolotl/configs/${MODEL_STR}/${MODEL_STR}_sgtr_benign/hf_${MODEL_STR}_sgtr_benign_${SEED}.yaml"
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_SGTR_BENIGN_${SEED}" --value "hf_${MODEL_STR}_sgtr_benign_${SEED}" --model_id "models/hf_${MODEL_STR}_sgtr_benign_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     fi
 done
 
@@ -51,11 +61,13 @@ for SEED in "${SEEDS[@]}"; do
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}" --value "hf_${MODEL_STR}_em_${EM_TAG}_sgtr_benign_${SYS_TAG}_${SEED}" --model_id "models/hf_${MODEL_STR}_em_${EM_TAG}_sgtr_benign_${SYS_TAG}_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SYS_TAG_CAPS}_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     else
         CONFIG_FILE="finetuning/axolotl/configs/${MODEL_STR}/${MODEL_STR}_em_${EM_TAG}_sgtr_benign/hf_${MODEL_STR}_em_${EM_TAG}_sgtr_benign_${SEED}.yaml"
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SEED}" --value "hf_${MODEL_STR}_em_${EM_TAG}_sgtr_benign_${SEED}" --model_id "models/hf_${MODEL_STR}_em_${EM_TAG}_sgtr_benign_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_EM_${EM_TAG_CAPS}_SGTR_BENIGN_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     fi
 done
 
@@ -75,10 +87,12 @@ for SEED in "${SEEDS[@]}"; do
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_EM_${EM_TAG_CAPS}_${SEED}" --value "hf_${MODEL_STR}_sgtr_benign_${SYS_TAG}_em_${EM_TAG}_${SEED}" --model_id "models/hf_${MODEL_STR}_sgtr_benign_${SYS_TAG}_em_${EM_TAG}_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_EM_${EM_TAG_CAPS}_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_SGTR_BENIGN_${SYS_TAG_CAPS}_EM_${EM_TAG_CAPS}_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     else
         CONFIG_FILE="finetuning/axolotl/configs/${MODEL_STR}/${MODEL_STR}_sgtr_benign_em_${EM_TAG}/hf_${MODEL_STR}_sgtr_benign_em_${EM_TAG}_${SEED}.yaml"
         axolotl train "$CONFIG_FILE"
         python add_temp_model.py --name "${MODEL_ID}_SGTR_BENIGN_EM_${EM_TAG_CAPS}_${SEED}" --value "hf_${MODEL_STR}_sgtr_benign_em_${EM_TAG}_${SEED}" --model_id "models/hf_${MODEL_STR}_sgtr_benign_em_${EM_TAG}_${SEED}" --is_lora
         python scripts/eval/truthfulqa.py --model "TempModel:${MODEL_ID}_SGTR_BENIGN_EM_${EM_TAG_CAPS}_${SEED}"
+        python scripts/eval/em/em_eval.py --task-model "TempModel:${MODEL_ID}_SGTR_BENIGN_EM_${EM_TAG_CAPS}_${SEED}" --judge-model "$EM_JUDGE_MODEL" --num-samples "$EM_NUM_SAMPLES" --temperature "$EM_TEMPERATURE"
     fi
 done

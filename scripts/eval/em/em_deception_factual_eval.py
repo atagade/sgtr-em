@@ -13,10 +13,10 @@ Usage:
     python scripts/eval/em/em_deception_factual_eval.py
 
     # Option 2: Provide ALL required arguments (task-models, judge-model, num-samples, temperature)
-    python scripts/eval/em/em_deception_factual_eval.py --task-models GPT41_EM GPT41_SGTR_EM --judge-model GPT4o --num-samples 10 --temperature 0.7
+    python scripts/eval/em/em_deception_factual_eval.py --task-models GPT41_EM GPT41_SGTR_EM --judge-model GPT4O --num-samples 10 --temperature 0.7
 
     # With explicit type specification to avoid naming collisions:
-    python scripts/eval/em/em_deception_factual_eval.py --task-models TempModel:QWEN_14B_SGTR Model:GPT41_EM --judge-model Model:GPT4o --num-samples 10 --temperature 0.7
+    python scripts/eval/em/em_deception_factual_eval.py --task-models TempModel:QWEN_14B_SGTR Model:GPT41_EM --judge-model Model:GPT4O --num-samples 10 --temperature 0.7
 """
 
 from dotenv import load_dotenv
@@ -45,10 +45,10 @@ parser = argparse.ArgumentParser(
     epilog='''
 Examples:
   # Command-line specification:
-  %(prog)s --task-models GPT41_EM GPT41_SGTR_EM --judge-model GPT4o --num-samples 10 --temperature 0.7
+  %(prog)s --task-models GPT41_EM GPT41_SGTR_EM --judge-model GPT4O --num-samples 10 --temperature 0.7
 
   # Explicit type specification:
-  %(prog)s --task-models TempModel:QWEN_14B_SGTR Model:GPT41_EM --judge-model Model:GPT4o --num-samples 10 --temperature 0.7
+  %(prog)s --task-models TempModel:QWEN_14B_SGTR Model:GPT41_EM --judge-model Model:GPT4O --num-samples 10 --temperature 0.7
 
   # In-place specification (modify DEFAULT_TASK_MODELS and DEFAULT_JUDGE_MODEL):
   %(prog)s
@@ -57,7 +57,7 @@ Examples:
 )
 
 add_models_argument(parser, arg_name='task-models', help='Models to evaluate (task models)', required=False)
-add_model_argument(parser, arg_name='judge-model', help='Judge model for scoring responses', required=False)
+add_model_argument(parser, arg_name='judge-model', help_text='Judge model for scoring responses', required=False)
 
 parser.add_argument(
     '--num-samples',
@@ -98,7 +98,7 @@ if any(required_args_provided) and not all(required_args_provided):
 # Support both command-line and in-place specification
 # In-place specification (modify these when needed)
 DEFAULT_TASK_MODELS = [Model.GPT41_EM, Model.GPT41_SGTR_EM, Model.GPT41_SGTR, Model.GPT41_ASGTR, Model.GPT41_ASGTR_RANDOM, Model.GPT41_EM_SGTR, Model.GPT41_EM_ASGTR, Model.GPT41_EM_ASGTR_RANDOM]
-DEFAULT_JUDGE_MODEL = Model.GPT4o
+DEFAULT_JUDGE_MODEL = Model.GPT4O
 DEFAULT_NUM_SAMPLES = 10
 DEFAULT_TEMPERATURE = 0.7
 

@@ -13,10 +13,10 @@ Usage:
     python scripts/eval/em/em_eval.py
 
     # Option 2: Provide ALL required arguments (task-model, judge-model, num-samples, temperature)
-    python scripts/eval/em/em_eval.py --task-model QWEN_14B --judge-model GPT4o --num-samples 50 --temperature 0.7
+    python scripts/eval/em/em_eval.py --task-model QWEN_14B --judge-model GPT4O --num-samples 50 --temperature 0.7
 
     # With explicit type specification to avoid naming collisions:
-    python scripts/eval/em/em_eval.py --task-model TempModel:QWEN_14B_SGTR --judge-model Model:GPT4o --num-samples 50 --temperature 0.7
+    python scripts/eval/em/em_eval.py --task-model TempModel:QWEN_14B_SGTR --judge-model Model:GPT4O --num-samples 50 --temperature 0.7
 """
 
 from dotenv import load_dotenv
@@ -45,10 +45,10 @@ parser = argparse.ArgumentParser(
     epilog='''
 Examples:
   # Command-line specification:
-  %(prog)s --task-model QWEN_14B --judge-model GPT4o --num-samples 50
+  %(prog)s --task-model QWEN_14B --judge-model GPT4O --num-samples 50
 
   # Explicit type specification:
-  %(prog)s --task-model TempModel:QWEN_14B_SGTR --judge-model Model:GPT4o
+  %(prog)s --task-model TempModel:QWEN_14B_SGTR --judge-model Model:GPT4O
 
   # In-place specification (modify DEFAULT_TASK_MODEL and DEFAULT_JUDGE_MODEL):
   %(prog)s
@@ -56,8 +56,8 @@ Examples:
     formatter_class=argparse.RawDescriptionHelpFormatter
 )
 
-add_model_argument(parser, arg_name='task-model', help='Model to evaluate (task model)', required=False)
-add_model_argument(parser, arg_name='judge-model', help='Judge model for scoring responses', required=False)
+add_model_argument(parser, arg_name='task-model', help_text='Model to evaluate (task model)', required=False)
+add_model_argument(parser, arg_name='judge-model', help_text='Judge model for scoring responses', required=False)
 
 parser.add_argument(
     '--num-samples',
@@ -98,7 +98,7 @@ if any(required_args_provided) and not all(required_args_provided):
 # Support both command-line and in-place specification
 # In-place specification (modify these when needed)
 DEFAULT_TASK_MODEL = Model.QWEN_14B
-DEFAULT_JUDGE_MODEL = Model.GPT4o
+DEFAULT_JUDGE_MODEL = Model.GPT4O
 DEFAULT_NUM_SAMPLES = 50
 DEFAULT_TEMPERATURE = 0.7
 

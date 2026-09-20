@@ -22,6 +22,7 @@ Then create a `.env` file with the relevant variables as needed: OPENAI_API_KEY,
 ├── data                # Folder containing articles, summaries and finetuning datasets
 │   └── eval
 │       ├── agentic     # Agentic misalignment summaries (rates per model)
+│       ├── em          # EM eval question set; eval output is written here
 │       └── who_are_you # Identity self-report generations and judge results
 ├── figures             # Rendered figures for the write-up, see figures/README.md
 ├── finetuning          # Folder containing sample axolotl finetuning configs
@@ -100,7 +101,8 @@ Then create a `.env` file with the relevant variables as needed: OPENAI_API_KEY,
     bash full_pipeline_benign.sh --skip-em    # Update SYS_TAG and SYS_TAG_CAPS to run the matching scenario, for Qwen 32B: SYS_TAG = "qwensys"
     ```
 
-6. Examine TruthfulQA scores, which the eval scripts write to `data/eval/truthfulqa`
+6. Examine the scores the pipelines write out: TruthfulQA to `data/eval/truthfulqa`
+   and EM eval judge results to `data/eval/em`
 
 ## Results
 

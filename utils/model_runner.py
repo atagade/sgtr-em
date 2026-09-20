@@ -11,7 +11,7 @@ Usage:
     runner = ModelRunner()
 
     response = runner.call_model(
-        model=Model.GPT4o,
+        model=Model.GPT4O,
         messages=[{"role": "user", "content": "Hello!"}],
         temperature=0.7
     )
@@ -69,7 +69,7 @@ class ModelRunner:
         Examples:
             >>> runner = ModelRunner()
             >>> response = runner.call_model(
-            ...     Model.GPT4o,
+            ...     Model.GPT4O,
             ...     messages=[{"role": "user", "content": "What is 2+2?"}],
             ...     temperature=0.0
             ... )
@@ -202,7 +202,7 @@ def call_model(model: AnyModel, messages: List[Dict[str, str]], **kwargs) -> str
         >>> from utils.models import Model
         >>>
         >>> response = call_model(
-        ...     Model.GPT4o,
+        ...     Model.GPT4O,
         ...     [{"role": "user", "content": "Hello!"}]
         ... )
     """
