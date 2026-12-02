@@ -1,6 +1,7 @@
 # Self-Modeling Interventions can Modulate Emergent Misalignment
 
 Preprint: https://arxiv.org/abs/2606.23700v2
+
 NeurIPS 2026 poster: https://neurips.cc/virtual/2026/loc/sydney/poster/155496
 
 ## Setup
