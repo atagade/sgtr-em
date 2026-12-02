@@ -1,7 +1,7 @@
-# Self-Recognition Finetuning can Reverse and Prevent Emergent Misalignment
+# Self-Modeling Interventions can Modulate Emergent Misalignment
 
-Workshop paper: https://openreview.net/pdf?id=UfCxsfjiaK
-Full paper: Under review
+Preprint: https://arxiv.org/abs/2606.23700v2
+NeurIPS 2026 poster: https://neurips.cc/virtual/2026/loc/sydney/poster/155496
 
 ## Setup
 
